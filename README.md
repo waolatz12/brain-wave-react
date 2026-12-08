@@ -122,7 +122,7 @@ This is an educational project built for learning and practice purposes. Brainwa
 
 Backend Engineer | Software Developer
 
-GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/waolatz12)
+GitHub: [@waolatz12](https://github.com/waolatz12)
 
 ---
 
