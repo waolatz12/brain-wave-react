@@ -54,7 +54,7 @@ Ensure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/brainwave.git
+   git clone https://github.com/waolatz12/brain-wave-react.git
    ```
 
 2. Navigate into the project directory:
